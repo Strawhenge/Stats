@@ -13,6 +13,8 @@ namespace Strawhenge.Stats.Tests
             _testOutputHelper = testOutputHelper;
         }
 
+        public bool IsEnabled(LogLevel level) => true;
+
         public void LogInformation(string message) =>
             _testOutputHelper.WriteLine($"[Information] {message}");
 

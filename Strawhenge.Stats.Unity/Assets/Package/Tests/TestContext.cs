@@ -1,4 +1,3 @@
-using Strawhenge.Common.Unity;
 using UnityEngine;
 
 namespace Strawhenge.Stats.Unity.Tests
